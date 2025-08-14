@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/FinalScenes/TitleScreen.unity
+    guid: f0f11b14cf82ad94598ee6674a8e1746
+  - enabled: 1
+    path: Assets/Scenes/FinalScenes/FinalScene.unity
+    guid: 4b3c3232b438f6b4caf038787c8b0dd2
+  - enabled: 1
+    path: Assets/Scenes/FinalScenes/Victory.unity
+    guid: 1cb14b1b152081242b1318cf32683de0
+  - enabled: 1
+    path: Assets/Scenes/FinalScenes/GameOver.unity
+    guid: 81da962282d74cb43b1bc168511505eb
+  m_configObjects: {}
